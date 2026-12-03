@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DK JARVIS AI</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_back">পিছনে যান</string>
+    <string name="clear_chat">চ্যাট মুছুন</string>
+    <string name="input_placeholder">DK JARVIS AI-কে জিজ্ঞাসা করুন...</string>
+    <string name="send_message">বার্তা পাঠান</string>
+    <string name="mic_bangla_voice">বাংলা ভয়েস ইনপুট</string>
+    <string name="speak_response">উত্তর পড়ে শোনান</string>
+    <string name="stop_speaking">পড়া বন্ধ করুন</string>
+</resources>

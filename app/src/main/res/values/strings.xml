@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DK JARVIS AI</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_back">Back</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="input_placeholder">Ask DK JARVIS AI...</string>
+    <string name="send_message">Send message</string>
+    <string name="mic_bangla_voice">Voice input</string>
+    <string name="speak_response">Read response aloud</string>
+    <string name="stop_speaking">Stop speaking</string>
+</resources>
